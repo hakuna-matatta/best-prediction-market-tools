@@ -243,6 +243,7 @@ Pull requests welcome — contributions are encouraged to keep this list current
 ## Trading Bots & Automation
 
 - [Polymarket Agents](https://github.com/Polymarket/agents) — Official AI agents framework with LLM integration and autonomous trading scaffolding.
+- [Homerun](https://github.com/braedonsaunders/homerun) — Open-source Polymarket & Kalshi trading platform: Python strategies, L2 backtesting, paper/live execution, 25+ built-in strategies, copy trading, AI scoring.
 - [polymarket-spike-bot](https://github.com/username/polymarket-spike-bot) — Spike-detection bot with real-time monitoring and automatic execution.
 - [polymarket-trading](https://github.com/username/polymarket-trading) — Simple command-line trading utility.
 - [Polycule](https://www.polycule.trade/) — Telegram-native trading with group, copy, and mobile-first flows.
