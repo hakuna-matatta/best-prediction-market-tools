@@ -161,6 +161,7 @@ Pull requests welcome — contributions are encouraged to keep this list current
 - [PolyScalping](https://polyscalping.org/) — Scans Polymarket every minute for scalping and arb setups with rich filters.
 - [Polymarket JB Bot](https://t.me/polymarket_jb_bot) — Open-source Telegram bot for arbitrage alerts, orderbook depth, and one-click trading.
 - [Prediction Hunt](https://predictionhunt.com/) — Cross-venue comparison and arb detection across Kalshi, Polymarket, and PredictIt, refreshed every five minutes.
+- [Dissonance.fi](https://dissonance.fi/?utm_source=dir&utm_medium=listing&utm_campaign=hakuna) — Cross-venue prediction market intelligence that matches the same event across Kalshi, Polymarket, Limitless and other venues and flags where their prices disagree, checked after fees and order-book depth. Covers pair and bundle gaps, carry/settlement, relative value and catalyst context, with a free delayed Telegram feed and a Pro plan with real-time alerts and API access.
 
 ---
 
