@@ -124,6 +124,7 @@ Pull requests welcome — contributions are encouraged to keep this list current
 - [pm.wiki](https://pm.wiki/) — Independent directory cataloguing 350+ prediction market projects.
 - [Polyguana](https://polyguana.com/) — Analytics platform with trader leaderboards and market statistics.
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/) — Community-built Polymarket statistics and insights.
+- [Prediction Terminal](https://predictionterminal.xyz) — The most advanced analytics platform for prediction markets. Check trader expertise with Smart Scores, spot trading styles and market signals with Smart Tags, and follow the money to see where skilled traders move. Compare odds across venues, track groups of traders and set alerts. Dig into trader and market analytics, positions, P&L, combos, live order books and topic pages, with table, calendar and bubble map views, Smart Search, watchlists, portfolio and calculators. Covers Polymarket, Kalshi, Hyperliquid and others.
 
 ---
 
