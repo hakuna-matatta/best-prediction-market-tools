@@ -400,6 +400,7 @@ Pull requests welcome — contributions are encouraged to keep this list current
 - [Liquid](https://protocol.useliquid.xyz) — Insurance protocol for prediction markets with one-tap loss caps and cash-back.
 - [PolyHedg](https://polyhedg.com/) — Hedging-as-a-service that turns event risk into predictable cost via Polymarket strategies.
 - [PolyFund](https://www.polyfund.so/) — Decentralized fund platform where skilled predictors manage capital for others.
+- [Probline Kalshi Calculator](https://probline.dev/tools/kalshi-calculator) — Free browser calculator that turns a Kalshi price into American odds and shows the fee, payout, and break-even after fees.
 
 ---
 
